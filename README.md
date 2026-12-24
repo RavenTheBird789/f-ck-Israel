@@ -9,7 +9,7 @@ Requirements:
 Installation & setup
 
 ```bash
-git clone [https://github.com/RavenTheBird789/f-ck-Israel](https://github.com/RavenTheBird789/f-ck-Israel)
+git clone https://github.com/RavenTheBird789/f-ck-Israel
 cd f-ck-Israel
 (Optional setup of Virtual Environment steps go here)
 Install-Module -Name Write-Figlet -Scope CurrentUser (Windows only)
