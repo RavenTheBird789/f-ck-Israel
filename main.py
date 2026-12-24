@@ -16,6 +16,12 @@ def run_powershell(command: str):
 
 def run_bash(command: str):
     try:
+        # Convert CRLF (\r\n) to LF (\n) if OS isn't Windows
+        with open(command, "rb") as f:
+            content = f.read().replace(b"\r\n", b"\n")
+        with open(command, "wb") as f:
+            f.write(content)
+
         subprocess.run(
             ["bash", command],
             text=True,
