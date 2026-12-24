@@ -4,7 +4,7 @@ ASCII Art spelling out "F*CK ISRAEL" vertically. Because F*CK ISRAEL!
 Requirements:
 1. Ensure the latest version of python in installed in your terminal (python 3.9+)
 2. Ensure that either bash or PowerShell are installed (depending on your OS)
-3. Ensure the Write-Figlet PowerShell module is installed
+3. Ensure the Write-Figlet PowerShell module is installed (Windows only)
 
 Installation & setup
 
