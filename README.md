@@ -30,7 +30,7 @@ To run
 python3 main.py
 ```
 
-Optional shortcut
+Optional shortcut (in bash)
 
 ```bash
 alias main="python3 main.py"
